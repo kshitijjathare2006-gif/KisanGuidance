@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KisanGuidance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>KisanGuidance 🌿</h1>
+            <p>Smart Harvest & Market Routing</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="cropSelect">What are you growing?</label>
+                <select id="cropSelect">
+                    <option value="tomatoes">Tomatoes</option>
+                    <option value="onions">Onions</option>
+                    <option value="potatoes">Potatoes</option>
+                </select>
+                <button id="getAdviceBtn">Get AI Guidance</button>
+            </div>
+
+            <div id="resultCard" class="result-card hidden">
+                <h2 id="statusIcon">🟢</h2>
+                <h3 id="recommendationText">Loading...</h3>
+                <div class="reasoning">
+                    <strong>Why?</strong>
+                    <ul id="reasonList"></ul>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
